@@ -3,10 +3,9 @@
   "version": "1.0.0",
   "main": "app.js",
   "scripts": {
+    "start": "node main.js",
     "test": "jest"
   },
-  "author": "",
-  "license": "ISC",
   "dependencies": {
     "@solana/web3.js": "^1.98.2",
     "bcryptjs": "^3.0.2",
@@ -28,6 +27,5 @@
     "querystring": "^0.2.1",
     "sanitize-html": "^2.14.0",
     "url": "^0.11.4"
-  },
-  "description": ""
+  }
 }
